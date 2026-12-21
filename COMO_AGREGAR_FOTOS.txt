@@ -1,0 +1,70 @@
+=========================================
+  CÓMO AGREGAR TUS FOTOS Y VIDEOS 💕
+=========================================
+
+📁 ESTRUCTURA DE CARPETAS:
+   recuerdos/
+   ├── fotos/        ← mete aquí todas tus fotos (.jpg, .png, .webp)
+   ├── videos/       ← mete aquí todos tus videos (.mp4, .mov, .webm)
+   ├── index.html
+   ├── style.css
+   └── script.js
+
+─────────────────────────────────────────
+ PASO 1 — Agrega tus fotos y videos
+─────────────────────────────────────────
+  • Fotos  →  carpeta  fotos/
+  • Videos →  carpeta  videos/
+
+Ponles el nombre que quieras, ejemplo:
+  primer_concierto.jpg
+  dia_de_lluvia.jpg
+  video_cumple.mp4
+
+─────────────────────────────────────────
+ PASO 2 — Edita script.js
+─────────────────────────────────────────
+Abre script.js y busca la sección
+FOTOS_PORTADA y ARCHIVOS_GALERIA.
+
+▸ FOTOS_PORTADA → las fotos que se mueven
+  en la pantalla de inicio (el slideshow).
+  Solo pon las rutas, ejemplo:
+
+    const FOTOS_PORTADA = [
+      'fotos/primer_concierto.jpg',
+      'fotos/dia_de_lluvia.jpg',
+      ...
+    ];
+
+▸ ARCHIVOS_GALERIA → todas las fotos y videos
+  con su nombre y descripción, ejemplo:
+
+    const ARCHIVOS_GALERIA = [
+      {
+        tipo: 'foto',
+        src: 'fotos/primer_concierto.jpg',
+        nombre: 'Primer Concierto 🎵',
+        descripcion: 'Fuimos sin sabernos ni una canción jajaj'
+      },
+      {
+        tipo: 'foto',
+        src: 'fotos/dia_de_lluvia.jpg',
+        nombre: 'Día de lluvia ☔',
+        descripcion: 'Nos mojamos pero fue muy bonito'
+      },
+      {
+        tipo: 'video',
+        src: 'videos/video_cumple.mp4',
+        nombre: 'Mi cumpleaños 🎂',
+        descripcion: 'La mejor sorpresa que me han dado'
+      },
+    ];
+
+─────────────────────────────────────────
+ PASO 3 — Abre el proyecto
+─────────────────────────────────────────
+Abre index.html en tu navegador
+(doble clic) y listo! 🎉
+
+=========================================
