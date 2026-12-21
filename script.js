@@ -313,4 +313,36 @@ document.addEventListener('keydown', e => {
 });
 
 // ============================================================
+//  MÚSICA
+// ============================================================
+let musicaIniciada = false;
+
+function iniciarMusica() {
+  if (musicaIniciada) return;
+  const audio = document.getElementById('musica-fondo');
+  audio.volume = 0.35;
+  audio.play().then(() => {
+    musicaIniciada = true;
+    document.getElementById('btn-musica').textContent = '🎵';
+  }).catch(() => {});
+}
+
+function toggleMusica() {
+  const audio  = document.getElementById('musica-fondo');
+  const btn    = document.getElementById('btn-musica');
+  if (audio.paused) {
+    audio.play();
+    btn.textContent = '🎵';
+    btn.classList.remove('muted');
+  } else {
+    audio.pause();
+    btn.textContent = '🔇';
+    btn.classList.add('muted');
+  }
+}
+
+// ============================================================
 iniciarSlideshow();
+
+// Iniciar música al primer clic en cualquier parte
+document.addEventListener('click', iniciarMusica, { once: true });

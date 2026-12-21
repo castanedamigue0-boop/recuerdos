@@ -442,6 +442,44 @@ header h1 {
 }
 
 /* ══════════════════════════════════════════════
+   BOTÓN MÚSICA FLOTANTE
+══════════════════════════════════════════════ */
+#btn-musica {
+  position: fixed;
+  bottom: 28px;
+  right: 28px;
+  z-index: 999;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(255, 180, 210, 0.5);
+  background: rgba(10, 5, 18, 0.75);
+  backdrop-filter: blur(12px);
+  color: #fff;
+  font-size: 1.3rem;
+  cursor: pointer;
+  box-shadow: 0 4px 20px rgba(255, 100, 150, 0.3);
+  transition: all 0.3s ease;
+  animation: pulse-musica 2.5s ease-in-out infinite;
+}
+
+#btn-musica:hover {
+  transform: scale(1.12);
+  box-shadow: 0 6px 28px rgba(255, 100, 150, 0.55);
+  border-color: var(--rosa);
+}
+
+#btn-musica.muted {
+  opacity: 0.5;
+  animation: none;
+}
+
+@keyframes pulse-musica {
+  0%, 100% { box-shadow: 0 4px 20px rgba(255, 100, 150, 0.3); }
+  50%       { box-shadow: 0 4px 32px rgba(255, 100, 150, 0.6); }
+}
+
+/* ══════════════════════════════════════════════
    RESPONSIVE
 ══════════════════════════════════════════════ */
 @media (max-width: 720px) {

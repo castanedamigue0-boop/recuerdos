@@ -17,7 +17,6 @@
       <p class="subtitulo">Cada momento contigo es especial 💖</p>
       <button id="btn-entrar" onclick="entrarRecuerdos()">
         💌 Entrar a Recuerdos
-      </button>
     </div>
   </div>
 
@@ -46,6 +45,14 @@
     </div>
 
   </div>
+
+  <!-- Música de fondo -->
+  <audio id="musica-fondo" loop>
+    <source src="musica/Rauw Alejandro - Aquel Nap ZzZz.mp3" type="audio/mpeg" />
+  </audio>
+
+  <!-- Botón música flotante -->
+  <button id="btn-musica" onclick="toggleMusica()" title="Música">🎵</button>
 
   <script src="script.js"></script>
 </body>
