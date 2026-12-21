@@ -47,7 +47,7 @@ body {
   position: absolute;
   inset: 0;
   background-size: cover;
-  background-position: center;
+  background-position: center top; /* centra en la parte de arriba donde está la cara */
   opacity: 0;
   transition: opacity 1.6s ease-in-out;
 }
@@ -59,7 +59,7 @@ body {
 
 @keyframes zoom-lento {
   from { transform: scale(1);    }
-  to   { transform: scale(1.09); }
+  to   { transform: scale(1.06); }
 }
 
 .overlay {
@@ -298,19 +298,32 @@ header h1 {
 
 /* ── Lado media ── */
 .lado-media {
-  display: flex;
-  flex-direction: column;
-  gap: 18px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  align-content: start;
+}
+
+/* Si solo hay 1 foto ocupa todo el ancho */
+.lado-media .media-item:only-child {
+  grid-column: 1 / -1;
+}
+
+/* Si hay exactamente 2 fotos, cada una mitad */
+/* Si hay 3, la primera ocupa todo y las otras 2 abajo */
+.lado-media .media-item:first-child:nth-last-child(3) {
+  grid-column: 1 / -1;
 }
 
 .media-item {
   position: relative;
-  border-radius: 18px;
+  border-radius: 14px;
   overflow: hidden;
   cursor: pointer;
   border: 1px solid var(--card-borde);
   background: #0d0812;
   transition: transform 0.38s cubic-bezier(.22,.68,0,1.2), box-shadow 0.38s;
+  aspect-ratio: 4 / 3; /* proporción fija para que todas queden iguales */
 }
 
 .media-item:hover {
@@ -320,23 +333,25 @@ header h1 {
 
 .media-item img {
   width: 100%;
+  height: 100%;
   display: block;
   object-fit: cover;
-  max-height: 440px;
-  border-radius: 18px;
+  object-position: center top; /* muestra la cara, no los pies */
+  border-radius: 14px;
   transition: filter 0.3s;
 }
 
 .media-item:hover img {
-  filter: brightness(1.05);
+  filter: brightness(1.07);
 }
 
 /* Video dentro de tarjeta */
 .media-item.es-video video {
   width: 100%;
+  height: 100%;
   display: block;
-  border-radius: 18px;
-  max-height: 440px;
+  border-radius: 14px;
+  object-fit: cover;
   background: #000;
 }
 
@@ -346,17 +361,17 @@ header h1 {
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 4rem;
+  font-size: 3rem;
   color: rgba(255,255,255,0.92);
   background: radial-gradient(circle, rgba(0,0,0,0.45) 0%, rgba(0,0,0,0.1) 70%);
-  border-radius: 18px;
+  border-radius: 14px;
   cursor: pointer;
   transition: all 0.3s;
   pointer-events: auto;
 }
 
 .media-item.es-video:hover .play-btn {
-  font-size: 4.5rem;
+  font-size: 3.5rem;
   color: #fff;
 }
 
@@ -494,6 +509,10 @@ header h1 {
   .lado-texto {
     position: static;
     padding: 28px 22px;
+  }
+
+  .lado-media {
+    grid-template-columns: 1fr 1fr;
   }
 
   #capitulos {
