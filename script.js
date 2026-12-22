@@ -6,8 +6,8 @@ const CAPITULOS = [
     id: 'inicio',
     emoji: '⚡',
     etapa: 'El principio de todo',
-    nombre: 'El beso loco — cuando te conocí',
-    descripcion: 'Todo empezó ahí, en ese momento que no tenía ningún plan de que iba a cambiar todo. Te vi, algo pasó, y el mundo se sintió diferente desde ese instante. No sé exactamente cómo explicarlo pero ese primer momento quedó grabado en mí para siempre. Fue el inicio de la historia más bonita que he vivido. Gracias por haber estado ahí ese día.',
+    nombre: 'El beso loco — el comienzo de este amor',
+    descripcion: 'Todo empezó ahí, en un beso que fue una locura. Si no me hubieras dicho que sí me estaría arrepintiendo toda la vida. En ese momento no tenía ningún plan de que iba a cambiar todo. Te vi, algo pasó, y el mundo se sintió diferente desde ese instante. No sé exactamente cómo explicarlo pero ese primer momento quedó grabado en mí para siempre. Fue el inicio de la historia más bonita que he vivido. Gracias por haber estado ahí ese día.',
     archivos: [
       { tipo: 'video', src: 'videos/wl primer vezo loco cuando inicio todo .mp4' },
     ]
@@ -16,7 +16,7 @@ const CAPITULOS = [
     id: 'rumba',
     emoji: '🕺',
     etapa: 'El principio de todo',
-    nombre: 'De rumba donde nos conocimos',
+    nombre: 'De rumba donde nos encontramos — sin saber lo que iba a pasar',
     descripcion: 'Volver al lugar donde todo empezó, pero esta vez con tu mano en la mía, fue una sensación que no tiene comparación. Pensar en ese primer momento que te vi ahí y mirar todo lo que vino después... la vida me dio el mejor regalo en ese lugar. Con vos bailar no es solo bailar, es una de mis cosas favoritas del mundo.',
     archivos: [
       { tipo: 'foto',  src: 'fotos/haciendo las cosas dondenos conocimos de rumba jaaj.jpeg' },
@@ -143,8 +143,8 @@ const CAPITULOS = [
     id: 'viaje',
     emoji: '✨',
     etapa: 'Nuestras aventuras',
-    nombre: 'Primer viaje — ver las luces juntos',
-    descripcion: 'Ver esas luces contigo fue mágico de verdad. No era el destino, eras vos a mi lado lo que lo hacía especial. Caminar sin prisa, detenernos a mirar, perdernos un poco y reírnos de eso... esos momentos son los que más atesoro. El primer viaje juntos fue solo el comienzo de todo lo que quiero explorar contigo. El mundo se ve diferente cuando lo veo con tus ojos.',
+    nombre: 'Primera vez yendo a conocer pueblitos — ver las luces juntos',
+    descripcion: 'Ese día pasaron muchas cosas, como llegar a un pueblo sin luz jajaj. Pero ver esas luces contigo fue mágico de verdad. No era el destino, eras vos a mi lado lo que lo hacía especial. Caminar sin prisa, detenernos a mirar, perdernos un poco y reírnos de eso... esos momentos son los que más atesoro. El primer viaje juntos fue solo el comienzo de todo lo que quiero explorar contigo. El mundo se ve diferente cuando lo veo con tus ojos.',
     archivos: [
       { tipo: 'foto',  src: 'fotos/primer viaje  ver luces juntos .jpeg' },
       { tipo: 'foto',  src: 'fotos/primer viaje  ver luces juntos s.jpeg.jpeg' },
