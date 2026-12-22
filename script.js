@@ -3,7 +3,7 @@ const CAPITULOS = [
     id: 'novia',
     emoji: '💍',
     nombre: 'El día que te pedí que fueras mi novia',
-    descripcion: 'Ese día no sé cuántas veces ensayé lo que iba a decirte, y al final me salió todo diferente jajaj. Estaba nervioso, el corazón a mil, pero cuando te miré supe que no había forma de que me dijeras que no... o eso esperaba. Ese momento lo cargo conmigo a todas partes. Fue el inicio de lo más bonito que me ha pasado.',
+    descripcion: 'No existen palabras suficientes para describir lo que sentí ese día. Tenía todo planeado y al momento de verte se me olvidó todo lo que había ensayado. El corazón se me iba a salir del pecho, las manos me temblaban, pero cuando te miré a los ojos supe que eras exactamente la persona que quería a mi lado. Ese sí tuyo fue lo más bonito que he escuchado en mi vida. Gracias por elegirme también.',
     archivos: [
       { tipo: 'foto',  src: 'fotos/dia que te pedi que fueras mi novia.jpeg' },
       { tipo: 'foto',  src: 'fotos/dia que te pedi que fueras mi novia.jpeg.jpeg' },
@@ -22,7 +22,7 @@ const CAPITULOS = [
     id: 'concierto',
     emoji: '🎵',
     nombre: 'Primer concierto juntos',
-    descripcion: 'Quien va a un concierto sin saberse ni una cancion? Nosotros jajaj. Pero te juro que fue uno de los mejores ratos que hemos pasado. Cantando lo que nos inventabamos, bailando como si fueramos los unicos ahi. Eso es lo que me gusta de ti, que con vos cualquier plan se convierte en algo que no quiero olvidar.',
+    descripcion: 'Fuimos a ese concierto sin sabernos literalmente una sola canción, jajaj, y aun así fue uno de los mejores planes que hemos tenido. Nos inventamos las letras, bailamos como si nadie nos viera y me reí contigo hasta que me dolió el estómago. Eso es lo que más me gusta de estar con vos, que no importa lo que hagamos, siempre termina siendo algo que quiero repetir. Cada vez que escucho música me acuerdo de ese día.',
     archivos: [
       { tipo: 'foto',  src: 'fotos/primer concierto juntod.jpeg' },
       { tipo: 'foto',  src: 'fotos/concierto juntis.jpeg' },
@@ -37,8 +37,8 @@ const CAPITULOS = [
   {
     id: 'cumple',
     emoji: '🎂',
-    nombre: 'Primer cumpleaños que te celebre',
-    descripcion: 'Queria que ese dia fuera perfecto para vos. No se si lo logre del todo, pero lo intente con todo. Ver tu cara cuando llegaste, ese momento me quedo grabado. Ojala pueda seguir celebrando cada año a tu lado, porque hacerte sentir especial es algo que nunca me va a cansar.',
+    nombre: 'Primer cumpleaños que te celebré',
+    descripcion: 'Quería que ese día fuera tan especial como vos lo eres para mí. Planeé cada detalle pensando en tu sonrisa, en verte feliz, en que sintieras lo importante que sos. No sé si lo logré del todo, pero lo intenté con todo el amor que tengo. Ver tu cara cuando llegaste fue el regalo más grande que me pude llevar ese día. Espero poder celebrarte muchísimos cumpleaños más, siempre con la misma emoción o más.',
     archivos: [
       { tipo: 'foto',  src: 'fotos/primer cumpleaños juntos primero que te celebre .jpeg' },
       { tipo: 'foto',  src: 'fotos/regalo de tus cumpleaños.jpeg' },
@@ -51,8 +51,8 @@ const CAPITULOS = [
   {
     id: 'regalo',
     emoji: '🎁',
-    nombre: 'Regalos y detalles entre los dos',
-    descripcion: 'No era lo mas caro del mundo, pero lo elegi pensando en vos. Ese primer ramo, ese primer regalo... y vos tambien con tus carritos Hot Wheels jajaj, sabes bien como hacerme sonreir. Cada detalle que nos damos tiene mas valor del que parece porque viene con todo el cariño del mundo.',
+    nombre: 'Los regalos y detalles entre los dos',
+    descripcion: 'Cada regalo que te doy lo elijo pensando en vos, en lo que te hace feliz, en lo que te haría sonreír cuando lo abras. No es el precio, es el cariño que va dentro. Y vos también sos muy detallista conmigo, con tus carritos Hot Wheels jajaj, sabes exactamente cómo hacerme el día. Estos detalles chiquitos son los que construyen algo grande. Gracias por cada uno de ellos, amor.',
     archivos: [
       { tipo: 'foto', src: 'fotos/primer regalo que te di .jpeg' },
       { tipo: 'foto', src: 'fotos/primer regalo que te dii.jpeg' },
@@ -69,8 +69,8 @@ const CAPITULOS = [
   {
     id: 'tatuaje',
     emoji: '🖊️',
-    nombre: 'El dia que me tatue tu inicial',
-    descripcion: 'Eso no fue cualquier cosa. Llevar tu inicial en la piel es decirle al mundo que lo nuestro es real, que sos importante para mi de una manera que va mas alla de las palabras. Ese dia lo recuerdo muy bien y lo volveria a hacer sin pensarlo.',
+    nombre: 'El día que me tatué tu inicial',
+    descripcion: 'Esto no fue un impulso, fue una decisión. Llevar tu inicial en mi piel es mi forma de decirle al mundo que sos parte de mí, que lo nuestro es real y que no me avergüenzo de eso, todo lo contrario, me llena de orgullo. Cada vez que lo veo pienso en vos, en lo que hemos construido, en todo lo que nos falta por vivir. Fue uno de los días más importantes para mí y lo volvería a hacer sin pensarlo dos veces.',
     archivos: [
       { tipo: 'foto',  src: 'fotos/ek dia que e tatue tu inicia.jpeg' },
       { tipo: 'foto',  src: 'fotos/el dia que me tatue tu inicial.jpeg' },
@@ -80,8 +80,8 @@ const CAPITULOS = [
   {
     id: 'familia',
     emoji: '👨‍👩‍👧',
-    nombre: 'El dia que conoci toda tu familia',
-    descripcion: 'Llegue nervioso, no lo voy a negar. Conocer a tu familia era importante para mi porque queria caerles bien, queria que supieran que contigo voy en serio. Fue un dia especial que me hizo sentir mas cerca de vos todavia.',
+    nombre: 'El día que conocí toda tu familia',
+    descripcion: 'Llegué con los nervios a mil, quería caerles bien, quería que supieran que contigo voy en serio y que me importas de verdad. Conocer a tu familia fue conocer una parte más de vos, entender de dónde venís, ver con quiénes creciste. Ese día me enamoré un poco más de todo lo que te rodea. Gracias por presentarme a las personas más importantes de tu vida.',
     archivos: [
       { tipo: 'foto', src: 'fotos/dia que conoci tod tu familis.jpeg' },
       { tipo: 'foto', src: 'fotos/dia que conoci tu familia.jpeg' },
@@ -92,7 +92,7 @@ const CAPITULOS = [
     id: 'tucasa',
     emoji: '🏠',
     nombre: 'Primera vez que fui a tu casa',
-    descripcion: 'Estaba nervioso, no lo voy a negar. Pero desde que entre me senti bien, me senti comodo. Ver tu espacio, conocer tu mundo de mas cerca... eso fue algo especial. Desde ese dia me quede con ganas de volver siempre. Y aqui estamos.',
+    descripcion: 'Estaba nervioso pero desde que entré me sentí en casa. Ver tu espacio, tus cosas, el lugar donde vivís... fue como conocerte un poco más. Me gustó estar ahí, sentir que me dejabas entrar a tu mundo. Desde ese día me quedé con ganas de volver siempre. Y aquí seguimos, como si fuera lo más natural del mundo. Ojalá siempre sea así.',
     archivos: [
       { tipo: 'foto', src: 'fotos/primer vez que fuy a tu casa.jpeg' },
       { tipo: 'foto', src: 'fotos/primer vez que fuy a tu casaa.jpeg' },
@@ -101,8 +101,8 @@ const CAPITULOS = [
   {
     id: 'picos',
     emoji: '💋',
-    nombre: 'Marcandome con tus picos',
-    descripcion: 'Eso se te da muy bien jajaj. No se como lo haces pero cada pico tuyo se siente diferente. Con labial, sin labial, con tus unas... dejas marca en todo sentido y eso me encanta. Sos demasiado.',
+    nombre: 'Marcándome con tus picos',
+    descripcion: 'Jajaj no sé si eres consciente de lo que haces cuando me das esos picos, pero con labial, con tus uñas, donde sea... dejas huella en todo sentido. Cada vez que lo haces me hace sentir tuyo y eso me encanta. Sos demasiado cariñosa y eso es uno de los mil motivos por los que me enamoré de vos. Nunca pares.',
     archivos: [
       { tipo: 'foto',  src: 'fotos/dia qe me marcaste con tus becitos.jpeg' },
       { tipo: 'foto',  src: 'fotos/marcandome co tus picos.jpeg' },
@@ -117,7 +117,7 @@ const CAPITULOS = [
     id: 'viaje',
     emoji: '✨',
     nombre: 'Primer viaje — ver las luces juntos',
-    descripcion: 'Salir a explorar contigo es diferente a todo. Ver esas luces juntos, caminar sin prisa, perdernos un poco y reirnos de eso... esos momentos son los que mas atesoro. El primer viaje juntos fue solo el comienzo. Quiero seguir conociendome contigo en cada lugar nuevo que pisemos.',
+    descripcion: 'Ver esas luces contigo fue mágico de verdad. No era el destino, eras vos a mi lado lo que lo hacía especial. Caminar sin prisa, detenernos a mirar, perdernos un poco y reírnos de eso... esos momentos son los que más atesoro. El primer viaje juntos fue solo el comienzo de todo lo que quiero explorar contigo. El mundo se ve diferente cuando lo veo con tus ojos.',
     archivos: [
       { tipo: 'foto',  src: 'fotos/primer viaje  ver luces juntos .jpeg' },
       { tipo: 'foto',  src: 'fotos/primer viaje  ver luces juntos s.jpeg.jpeg' },
@@ -134,7 +134,7 @@ const CAPITULOS = [
     id: 'velitas',
     emoji: '🕯️',
     nombre: 'Primera vez prendiendo velitas juntos',
-    descripcion: 'Esa tradicion contigo se siente diferente. Prender velitas juntos, hacer el deseo y quedarnos en silencio un momento... esos rituales pequenos son los que construyen algo grande entre dos personas. Espero que sigamos haciendolo muchos anos mas.',
+    descripcion: 'Hay algo muy especial en ese ritual. Prender esa velita juntos, hacer el deseo en silencio, quedarnos un momento quietos con la llama entre los dos... eso tiene una magia que no sé explicar. Cada vez que lo hacemos pienso en lo agradecido que estoy de tenerte. Ese momento sencillo se quedó grabado en mí. Espero que sigamos haciéndolo muchos diciembres más.',
     archivos: [
       { tipo: 'foto', src: 'fotos/primer vez prendiendo velitas  junto .jpeg' },
       { tipo: 'foto', src: 'fotos/primer vez prendiendo velitas juntos.jpeg' },
@@ -145,7 +145,7 @@ const CAPITULOS = [
     id: 'partido',
     emoji: '⚽',
     nombre: 'Primera vez que me acompañaste al partido',
-    descripcion: 'No tenias que venir y viniste. Eso dice mucho de vos. Ver el partido con vos al lado fue diferente, mejor. Gracias por acompañarme en lo que a mi me gusta, eso no se me olvida.',
+    descripcion: 'No tenías que venir y viniste. Eso me dijo mucho de vos. Acompañarme en lo que a mí me apasiona, así no te llame tanto la atención, es un acto de amor que no se me olvida. Estar en ese partido con vos al lado fue diferente a todos los anteriores. Gracias por interesarte en lo que me gusta, por querer ser parte de cada rincón de mi vida.',
     archivos: [
       { tipo: 'foto', src: 'fotos/primer vex que me acompañaste al partido.jpeg' },
     ]
@@ -154,7 +154,7 @@ const CAPITULOS = [
     id: 'rumba',
     emoji: '🕺',
     nombre: 'De rumba juntos',
-    descripcion: 'Volver al lugar donde todo empezo pero esta vez contigo de mi mano fue raro y bonito al mismo tiempo. Y las rumbas que siguieron despues... cada una mejor que la anterior. Con vos hasta bailar se siente diferente.',
+    descripcion: 'Volver al lugar donde todo empezó, pero esta vez con tu mano en la mía, fue una sensación que no tiene comparación. Pensar en ese primer momento que te vi ahí y mirar todo lo que vino después... la vida me dio el mejor regalo en ese lugar. Y las rumbas que siguieron después fueron igual de especiales. Con vos bailar no es solo bailar, es una de mis cosas favoritas del mundo.',
     archivos: [
       { tipo: 'foto',  src: 'fotos/haciendo las cosas dondenos conocimos de rumba jaaj.jpeg' },
       { tipo: 'foto',  src: 'fotos/haciendo las cosas dondenos conocimos de rumba jaaja.jpeg' },
@@ -169,7 +169,7 @@ const CAPITULOS = [
     id: 'filtros',
     emoji: '🤪',
     nombre: 'Molestandote con filtros',
-    descripcion: 'Jajaj ese es uno de mis hobbies favoritos contigo. Ponerte los filtros mas ridiculos y ver tu reaccion no tiene precio. Siempre terminas riendo aunque al principio finjas que te da rabia. Te amo cuando haces eso.',
+    descripcion: 'Jajaj esto es uno de mis hobbies favoritos y no lo voy a cambiar. Ver tu reacción cuando te pongo el filtro más ridículo que encuentro no tiene precio. Siempre terminas riendo aunque al principio finjas que te da rabia... eso también me encanta. Esas caras tuyas que solo yo veo son un tesoro. Gracias por aguantarme, amor, aunque sé que en el fondo lo disfrutas tanto como yo.',
     archivos: [
       { tipo: 'foto',  src: 'fotos/burlandoe de ti con filtros.jpeg' },
       { tipo: 'foto',  src: 'fotos/burlandome de ti con picos.jpeg' },
@@ -188,7 +188,7 @@ const CAPITULOS = [
     id: 'mascarillas',
     emoji: '🧖',
     nombre: 'Haciendo mascarillas juntos',
-    descripcion: 'Nadie me dijo que un plan tan random iba a ser de mis favoritos jajaj. Ahi estabamos los dos con la cara untada, riendonos de nosotros mismos. Hermosa igual con todo eso en la cara, eso tambien hay que decirlo.',
+    descripcion: 'Nunca pensé que un plan tan sencillo se iba a convertir en uno de mis favoritos. Estar ahí los dos con la cara untada, riendo de nosotros mismos, sin apuro... eso es lo que busco en una relación. Esos momentos simples donde no hay nada especial pero todo es especial porque estás vos. Y hermosa igual con todo eso en la cara, eso también hay que decirlo con todas las letras.',
     archivos: [
       { tipo: 'foto',  src: 'fotos/haciendo mascarillas juntos .jpeg' },
       { tipo: 'foto',  src: 'fotos/mascarilla juntos.jpeg' },
@@ -201,7 +201,7 @@ const CAPITULOS = [
     id: 'figuritas',
     emoji: '🎨',
     nombre: 'Armando figuritas juntos',
-    descripcion: 'Nunca pense que algo tan sencillo como armar figuritas se iba a convertir en uno de esos planes que quiero repetir siempre. Contigo todo tiene otro sabor, hasta las cosas mas simples.',
+    descripcion: 'Jajaj ¿quién diría que armar figuritas juntos iba a ser de los planes más lindos? Pero así funciona todo contigo, cualquier cosa se vuelve un buen recuerdo. Ese rato concentrados, ayudándonos, hablando de cualquier cosa... lo quiero repetir siempre. Con vos hasta lo más normal se convierte en algo que vale la pena guardar.',
     archivos: [
       { tipo: 'foto',  src: 'fotos/armando figuritas contigo.jpeg' },
       { tipo: 'video', src: 'videos/armando figuritas.mp4' },
@@ -210,8 +210,8 @@ const CAPITULOS = [
   {
     id: 'chimuelo',
     emoji: '😄',
-    nombre: 'Tu chimuelo',
-    descripcion: 'Esa sonrisa tuya es de las cosas que mas me gustan de vos. Cuando te ries de verdad, con todo, eso me derrite. Guarde esta foto porque quiero recordar siempre esa cara tan tuya.',
+    nombre: 'Tu chimuelo hermoso',
+    descripcion: 'Esa sonrisa tuya, esa risa de verdad que sale cuando algo te parece muy gracioso... es una de las cosas que más me gustan de vos. Cuando te ríes así, con todo el cuerpo, olvidándote de todo... ahí me enamoro otra vez. Guardé esta foto porque quiero tener siempre ese momento, esa cara tan tuya que solo yo tengo el privilegio de ver. Sos lo más bonito que tengo.',
     archivos: [
       { tipo: 'foto', src: 'fotos/tu chimuelo.jpeg' },
     ]
@@ -220,7 +220,7 @@ const CAPITULOS = [
     id: 'patineta',
     emoji: '🛹',
     nombre: 'Paseo en patineta juntos',
-    descripcion: 'Siguiendote en tus locuras como siempre jajaj. Pero eso es lo que hace que estar con vos sea tan divertido, nunca se que vamos a hacer y siempre termina siendo un buen rato.',
+    descripcion: 'Como siempre, siguiéndote en tus locuras jajaj. Pero eso es lo que hace tan divertido estar con vos, nunca sé exactamente qué vamos a hacer y siempre termina siendo mejor de lo que esperaba. Ese paseo en patineta fue uno de esos planes espontáneos que se quedan en la memoria. Gracias por incluirme en tus cosas, en tus ideas, en tu mundo.',
     archivos: [
       { tipo: 'video', src: 'videos/paseo en patineta juntos .mp4' },
     ]
@@ -229,7 +229,7 @@ const CAPITULOS = [
     id: 'cocina',
     emoji: '👨‍🍳',
     nombre: 'Cocinando juntos — casi quemo la cocina',
-    descripcion: 'Jajaj ese dia fue epico. No somos los mejores cocineros del mundo pero la pasamos increible intentandolo. Con vos hasta el caos es divertido.',
+    descripcion: 'Jajaj definitivamente no somos chef, pero la pasamos increíble intentándolo. Ese caos en la cocina, casi quemando todo, mirándonos y riendo... fue épico. Me encanta que podamos hacer ese tipo de cosas juntos, que no todo tenga que ser perfecto para que sea divertido. Con vos hasta el desastre tiene gracia. Ojalá cocinemos juntos muchas veces más aunque quememos algo.',
     archivos: [
       { tipo: 'video', src: 'videos/cocinando juntos casi quemo la cosina .mp4' },
     ]
@@ -238,7 +238,7 @@ const CAPITULOS = [
     id: 'dormidos',
     emoji: '😴',
     nombre: 'Dormiditas juntos',
-    descripcion: 'Estos son mis momentos favoritos. Cuando todo esta tranquilo, cuando no hay apuro, cuando solo estamos los dos. No necesito nada mas que eso.',
+    descripcion: 'Estos son mis momentos más favoritos de todos. Cuando el mundo se detiene, cuando no hay apuro por nada, cuando solo existimos nosotros dos y el silencio entre los dos se siente cómodo y bonito. Verte dormir tranquila es una de las cosas más lindas que he vivido. En esos momentos pienso que soy la persona más afortunada del mundo por tenerte.',
     archivos: [
       { tipo: 'foto',  src: 'fotos/arrunchados.jpeg' },
       { tipo: 'video', src: 'videos/dormiditas juntos.mp4' },
@@ -247,8 +247,8 @@ const CAPITULOS = [
   {
     id: 'broma',
     emoji: '💍😂',
-    nombre: 'Cuando te pedi que te casaras conmigo — de broma jajaja',
-    descripcion: 'Jajaj ese momento fue demasiado. Tu cara no tuvo precio. De broma fue... o no tanto. Quien sabe que nos depara el futuro, pero con vos me imagino todo.',
+    nombre: 'Cuando te pedí que te casaras conmigo — de broma jajaja',
+    descripcion: 'Jajaj tu cara en ese momento fue demasiado, no tuvo precio. Fue de broma... o no tanto. Quien sabe qué nos depara el futuro, pero lo que sí sé es que con vos me imagino todo. Cada etapa, cada locura, cada cosa que venga. No sé qué va a pasar mañana, pero sí sé que quiero que sigas siendo parte de mi historia por mucho, mucho tiempo más.',
     archivos: [
       { tipo: 'video', src: 'videos/que te pedi que te casaras conmigo de broma jajaja.mp4' },
     ]
@@ -256,8 +256,8 @@ const CAPITULOS = [
   {
     id: 'bb',
     emoji: '🐾',
-    nombre: 'Arrunchis y nuestra bb',
-    descripcion: 'Nuestra beba tambien es parte de esto. Ver como la queres, como la cuidan juntas, eso dice mucho de vos. Los tres hacemos un equipo muy bueno, y estos momentos juntos son de los mas tiernos que tengo guardados.',
+    nombre: 'Arrunchis con nuestra bb',
+    descripcion: 'Ella también es parte de nuestra historia. Ver cómo la amás, cómo la cuidan juntas, cómo se ponen las dos... eso me derrite el corazón. Nuestra bebé nos une de una manera que no esperaba pero que agradezco con todo. Los tres hacemos el mejor equipo. Gracias por quererla tanto, eso me dice todo de la clase de persona que sos.',
     archivos: [
       { tipo: 'foto', src: 'fotos/arrunchis y nuestra bb.jpeg' },
       { tipo: 'foto', src: 'fotos/con nuestra bb.jpeg' },
@@ -267,7 +267,7 @@ const CAPITULOS = [
     id: 'momentos',
     emoji: '🥰',
     nombre: 'Momentos que amo pasar contigo',
-    descripcion: 'No siempre tiene que ser algo grande para que sea especial. A veces es solo estar, sin hacer nada en particular, y aun asi sentir que ese momento vale la pena guardarlo. Contigo hasta lo mas normal se siente diferente.',
+    descripcion: 'No necesito que sea algo grande ni especial para que valga la pena. Con vos basta con estar. Esos ratos sin ningún plan, esas tardes donde no hacemos nada importante, esas conversaciones de la nada... son los que más me gustan. Contigo lo cotidiano se vuelve extraordinario. Gracias por cada uno de estos momentos, amor. Son los que más voy a recordar cuando sea viejo.',
     archivos: [
       { tipo: 'foto',  src: 'fotos/moemento que amo pasar contigo .jpeg' },
       { tipo: 'foto',  src: 'fotos/momentos que amo pasar contigo.jpeg' },
@@ -292,7 +292,6 @@ const CAPITULOS = [
   },
 ];
 
-// Fotos portada = primera foto de cada capitulo
 const FOTOS_PORTADA = CAPITULOS
   .map(c => c.archivos.find(a => a.tipo === 'foto'))
   .filter(Boolean)
@@ -398,11 +397,7 @@ function cargarCapitulos() {
 
         video.addEventListener('play',  () => { playBtn.style.display = 'none'; });
         video.addEventListener('pause', () => { playBtn.style.display = 'flex'; });
-
-        playBtn.addEventListener('click', (e) => {
-          e.stopPropagation();
-          video.play();
-        });
+        playBtn.addEventListener('click', (e) => { e.stopPropagation(); video.play(); });
 
         item.appendChild(video);
         item.appendChild(playBtn);
